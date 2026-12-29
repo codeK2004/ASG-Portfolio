@@ -34,7 +34,7 @@ React | TypeScript | Vite | CSS | JavaScript
 
 ## Live Portfolio
 
-[View My Portfolio](ADD_YOUR_VERCEL_LINK)
+[View My Portfolio] https://asg-portfolio.vercel.app/
 
 ---
 
