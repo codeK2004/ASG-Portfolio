@@ -1,20 +1,41 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Alamanda Steffanie Grace | Creative Portfolio
 
-# Run and deploy your AI Studio app
+Welcome to my creative portfolio! A collection of my work in content creation, video editing, creative direction and digital storytelling.
 
-This contains everything you need to run your app locally.
+## About Me
 
-View your app in AI Studio: https://ai.studio/apps/db1210e9-2fa8-47a5-a1c5-4a6f5092bfdd
+I'm Steffanie Grace, a Computer Science Engineering graduate passionate about creativity, digital media, technology and storytelling. I enjoy turning ideas into engaging digital content.
 
-## Run Locally
+## Skills
 
-**Prerequisites:**  Node.js
+- Content Creation & Social Media
+- Video Editing & Reels
+- Creative Direction & Visual Storytelling
+- Graphic Design
+- HTML, CSS, JavaScript & React
+- Python, SQL & GitHub
 
+## Featured Work
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- Instagram Reels & Carousels
+- Lifestyle & Fitness Content
+- Movie Editorials
+- Baking & Creative Content
+- Digital Campaign Concepts
+
+## Connect With Me
+
+- Instagram: [@dailywith_steff](https://www.instagram.com/dailywith_steff/)
+- LinkedIn: [Steffanie Grace](https://www.linkedin.com/in/a-steffanie-grace-797935293/)
+
+## Tech Stack
+
+React | TypeScript | Vite | CSS | JavaScript
+
+## Live Portfolio
+
+[View My Portfolio](ADD_YOUR_VERCEL_LINK)
+
+---
+
+*Creating, experimenting and bringing ideas to life.*
